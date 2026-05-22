@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f5ede0;
+  color: #3b2a1a;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #b07b65;
+  padding: 12px 30px;
+}
+
+.logo img {
+  height: 60px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #f5ede0;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.menu a:hover {
+  border-bottom: 2px solid #f5ede0;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-bar {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  background-color: #f5ede0;
+  color: #3b2a1a;
+}
+
+.nav-icons a {
+  color: #f5ede0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+/* HERO */
+.hero {
+  background-color: #b07b65;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-titulo {
+  font-size: 64px;
+  color: #f5ede0;
+  font-family: 'Georgia', serif;
+  letter-spacing: 4px;
+}
+
+.hero-subtitulo {
+  font-size: 28px;
+  color: #f5ede0;
+  font-style: italic;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background-color: #f5ede0;
+  color: #b07b65;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.hero-btn:hover {
+  background-color: #3b2a1a;
+  color: #f5ede0;
+}
+
+/*sobre a loja*/
+
+/* SOBRE */
+.sobre {
+  display: flex;
+  gap: 40px;
+  padding: 60px 80px;
+  align-items: center;
+  background-color: #f5ede0;
+}
+
+.sobre-imagem img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+.sobre-info h2 {
+  font-size: 36px;
+  color: #b07b65;
+  margin-bottom: 10px;
+}
+
+.sobre-info h3 {
+  margin-top: 20px;
+  color: #3b2a1a;
+}
+
+.sobre-info p {
+  color: #5a3e2b;
+  line-height: 1.6;
+}
